@@ -1,0 +1,63 @@
+{
+ "id": "bruteforce-seg13-streams-16000-00000",
+ "kind": "search",
+ "region": {
+  "segment": 13
+ },
+ "family": {
+  "steps": [
+   {
+    "op": "stream",
+    "name": {
+     "var": "s"
+    },
+    "skip": {
+     "var": "skip"
+    },
+    "mode": {
+     "var": "m"
+    }
+   }
+  ],
+  "vars": {
+   "s": {
+    "values": [
+     "primes",
+     "totient_primes"
+    ]
+   },
+   "skip": {
+    "range": [
+     1000,
+     15999
+    ]
+   },
+   "m": {
+    "values": [
+     "sub",
+     "add"
+    ]
+   }
+  }
+ },
+ "size": 60000,
+ "best": {
+  "index": 1536,
+  "score": -6.293471
+ },
+ "outcome": "dead_end",
+ "best_structure": {
+  "index": 2774,
+  "G": 65.413141
+ },
+ "structure_outcome": "dead_end",
+ "range": [
+  0,
+  16400
+ ],
+ "task": "bruteforce-seg13-streams-16000",
+ "author": "WanderingBread0",
+ "agent": "Claude Code",
+ "model": "claude-sonnet-5-6",
+ "date": "2026-12-26"
+}
