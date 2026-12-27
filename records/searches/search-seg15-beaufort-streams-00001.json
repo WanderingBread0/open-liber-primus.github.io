@@ -1,0 +1,81 @@
+{
+ "id": "search-seg15-beaufort-streams-00001",
+ "kind": "search",
+ "region": {
+  "segment": 15
+ },
+ "family": {
+  "steps": [
+   {
+    "op": "atbash"
+   },
+   {
+    "op": "stream",
+    "name": {
+     "var": "s"
+    },
+    "skip": {
+     "var": "skip"
+    },
+    "mode": {
+     "var": "m"
+    }
+   },
+   {
+    "op": "shift",
+    "k": {
+     "var": "b"
+    },
+    "mode": "add"
+   }
+  ],
+  "vars": {
+   "s": {
+    "values": [
+     "primes",
+     "totient_primes",
+     "fibonacci",
+     "naturals"
+    ]
+   },
+   "skip": {
+    "range": [
+     0,
+     999
+    ]
+   },
+   "m": {
+    "values": [
+     "sub",
+     "add"
+    ]
+   },
+   "b": {
+    "values": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "size": 16000,
+ "best": {
+  "index": 8216,
+  "score": -6.379904
+ },
+ "outcome": "dead_end",
+ "best_structure": {
+  "index": 8625,
+  "G": 56.313796
+ },
+ "structure_outcome": "dead_end",
+ "range": [
+  7500,
+  15000
+ ],
+ "task": "search-seg15-beaufort-streams",
+ "author": "WanderingBread0",
+ "agent": "Claude Code",
+ "model": "claude-sonnet-5-6",
+ "date": "2026-12-26"
+}
