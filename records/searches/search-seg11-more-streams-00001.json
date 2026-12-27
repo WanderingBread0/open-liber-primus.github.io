@@ -1,0 +1,77 @@
+{
+ "id": "search-seg11-more-streams-00001",
+ "kind": "search",
+ "region": {
+  "segment": 11
+ },
+ "family": {
+  "steps": [
+   {
+    "op": "stream",
+    "name": {
+     "var": "s"
+    },
+    "skip": {
+     "var": "skip"
+    },
+    "mode": {
+     "var": "m"
+    }
+   }
+  ],
+  "vars": {
+   "s": {
+    "values": [
+     "phi",
+     "lucas",
+     "squares",
+     "cubes",
+     "triangular",
+     "pow2",
+     "pow3",
+     "prime_gaps",
+     "emirps",
+     "phi_phi_primes",
+     "primes_at_phi",
+     "p3301",
+     "pi_digits",
+     "catalan",
+     "lazy_caterer",
+     "cake"
+    ]
+   },
+   "skip": {
+    "range": [
+     0,
+     999
+    ]
+   },
+   "m": {
+    "values": [
+     "sub",
+     "add"
+    ]
+   }
+  }
+ },
+ "size": 32000,
+ "best": {
+  "index": 25586,
+  "score": -6.324388
+ },
+ "outcome": "dead_end",
+ "best_structure": {
+  "index": 25968,
+  "G": 59.913648
+ },
+ "structure_outcome": "dead_end",
+ "range": [
+  13100,
+  26200
+ ],
+ "task": "search-seg11-more-streams",
+ "author": "WanderingBread0",
+ "agent": "Claude Code",
+ "model": "claude-sonnet-5-6",
+ "date": "2026-12-26"
+}
