@@ -1,0 +1,217 @@
+{
+ "id": "bruteforce-seg11-streams-interrupter-00000",
+ "kind": "search",
+ "region": {
+  "segment": 11
+ },
+ "family": {
+  "steps": [
+   {
+    "op": "stream",
+    "name": {
+     "var": "s"
+    },
+    "skip": {
+     "var": "skip"
+    },
+    "mode": {
+     "var": "m"
+    },
+    "literal": {
+     "var": "lit"
+    }
+   }
+  ],
+  "vars": {
+   "s": {
+    "values": [
+     "primes",
+     "totient_primes",
+     "fibonacci",
+     "naturals"
+    ]
+   },
+   "skip": {
+    "range": [
+     0,
+     199
+    ]
+   },
+   "m": {
+    "values": [
+     "sub",
+     "add"
+    ]
+   },
+   "lit": {
+    "values": [
+     {
+      "runes": [
+       "ᚠ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚢ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚦ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚩ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚱ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚳ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚷ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚹ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚻ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚾ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛁ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛄ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛇ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛈ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛉ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛋ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛏ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛒ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛖ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛗ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛚ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛝ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛟ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛞ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚪ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚫ"
+      ]
+     },
+     {
+      "runes": [
+       "ᚣ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛡ"
+      ]
+     },
+     {
+      "runes": [
+       "ᛠ"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "size": 46400,
+ "best": {
+  "index": 5802,
+  "score": -6.303254
+ },
+ "outcome": "dead_end",
+ "best_structure": {
+  "index": 4336,
+  "G": 153.009178
+ },
+ "structure_outcome": "dead_end",
+ "range": [
+  0,
+  13100
+ ],
+ "task": "bruteforce-seg11-streams-interrupter",
+ "author": "WanderingBread0",
+ "agent": "Claude Code",
+ "model": "claude-sonnet-5-6",
+ "date": "2026-12-26"
+}
