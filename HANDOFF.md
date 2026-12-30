@@ -5,3 +5,5 @@ Open the pull requests in this order. Each branch is on the fork; the pull reque
 | # | branch | files | verdicts | guard | leads | pull request line |
 |---|--------|-------|----------|-------|-------|-------------------|
 | 1 | bruteforce-seg07-recurrence2 | 20 | 20 VERIFIED, dead_end | exit 0 | none | 20 of 21 chunks of every order-2 recurrence key on segment 7: dead end. |
+| 2 | bruteforce-seg08-recurrence2 | 20 | 20 VERIFIED, dead_end | exit 0 | none | 20 of 33 chunks of every order-2 recurrence key on segment 8: dead end. |
+| 3 | bruteforce-seg12-recurrence2 | 20 | 20 VERIFIED, dead_end | exit 0 | none | 20 of 29 chunks of every order-2 recurrence key on segment 12: dead end. |
